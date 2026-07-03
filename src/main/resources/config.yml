@@ -1,0 +1,8 @@
+# RandomItemSpeedrun configuration
+#
+animation-duration-seconds: 5
+inventory-check-interval-ticks: 20
+excluded-materials: []
+
+game:
+  enabled: false

@@ -1,0 +1,9 @@
+name: RandomItemSpeedrun
+version: '${version}'
+main: com.lbypqp.randomitemspeedrun.RandomItemSpeedrunPlugin
+api-version: '1.21'
+description: Random item speedrun plugin skeleton for Paper 1.21.x.
+commands:
+  randomitem:
+    description: RandomItemSpeedrun root command.
+    usage: '/randomitem <start|stop|reroll|status>'
