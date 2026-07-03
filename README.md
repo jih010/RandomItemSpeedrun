@@ -1,16 +1,11 @@
 # RandomItemSpeedrun
 
-Paper 1.21.x용 Java Gradle 플러그인 프로젝트 뼈대입니다.
+마인크래프트 Paper 1.21.@ 용 랜덤 아이템 스피드런 플러그인
 
-## 요구 사항
-
-- Java 21 이상
-- Gradle 8.x 이상
-- Paper 1.21.x 서버
-
+대부분의 코드를 GPT로 썼습니다.
 ## 빌드 방법
 
-프로젝트 디렉터리로 이동한 뒤 빌드합니다.
+
 
 ```powershell
 cd RandomItemSpeedrun
@@ -29,16 +24,13 @@ macOS 또는 Linux에서는 다음 명령을 사용합니다.
 ./gradlew build
 ```
 
-다른 Paper 1.21.x 패치 버전으로 컴파일해야 하면 `gradle.properties`의 `paperApiVersion` 값을 바꾼 뒤 다시 빌드합니다.
+다른 Paper 버전으로 컴파일 하려면 `gradle.properties`의 `paperApiVersion` 값을 바꾼 뒤 다시 빌드
 
-## 서버 적용 방법
+## 사용 방법
 
-1. 서버를 중지합니다.
-2. 빌드된 JAR 파일을 Paper 서버의 `plugins` 폴더에 넣습니다.
-3. 서버를 다시 시작합니다.
-4. 콘솔이나 인게임에서 `/randomitem` 명령어를 확인합니다.
-
-현재 구현된 명령어는 다음과 같습니다.
+1. 빌드된 JAR 파일을 Paper 서버의 `plugins` 폴더에 넣습니다.
+2. 서버를 시작합니다.
+3. 콘솔이나 인게임에서 `/randomitem` 명령어를 확인합니다.
 
 ```text
 /randomitem start
@@ -46,5 +38,3 @@ macOS 또는 Linux에서는 다음 명령을 사용합니다.
 /randomitem reroll
 /randomitem status
 ```
-
-아직 게임 로직은 들어 있지 않고, 각 서브커맨드는 정상 등록 여부를 확인할 수 있는 응답만 반환합니다.
